@@ -13,6 +13,7 @@ function toggleMenu() {
 
 function openBooking(service = '') {
   if (service) serviceSelect.value = service;
+  
   modal.classList.add('is-open');
   modal.setAttribute('aria-hidden', 'false');
   document.body.style.overflow = 'hidden';
