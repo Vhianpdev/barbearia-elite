@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barbearia Elite — cortes, barba e cuidado masculino em cada detalhe.">
+  <title>Barbearia Elite | Corte e Estilo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <nav class="navbar container" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Barbearia Elite, início">
+        <span class="brand-mark">B</span>
+        <span>Barbearia <strong>Elite</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#sobre">A casa</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a class="nav-cta" href="#agendar">Agendar</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content container">
+      <p class="eyebrow">Desde 2018 · São Paulo</p>
+      <h1>O seu estilo<br><em>em boas mãos.</em></h1>
+      <p class="hero-text">Técnica, atenção aos detalhes e um ambiente pensado para você sair se sentindo sua melhor versão.</p>
+      <div class="hero-actions">
+        <a class="button button-gold" href="#agendar">Reservar horário <span>↗</span></a>
+        <a class="text-link" href="#servicos">Conheça os serviços <span>↓</span></a>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#sobre" aria-label="Conheça a barbearia"><span></span> Role para descobrir</a>
+  </header>
+
+  <main>
+    <section class="about section container" id="sobre">
+      <div class="section-label">01 / A casa</div>
+      <div class="about-content">
+        <h2>Mais que um corte.<br><em>Um ritual seu.</em></h2>
+        <div>
+          <p class="lead">Na Barbearia Elite, a tradição encontra o estilo contemporâneo. Cada atendimento começa com uma boa conversa e termina com um resultado que combina com você.</p>
+          <div class="stats">
+            <div><strong>8+</strong><span>anos de história</span></div>
+            <div><strong>3k</strong><span>clientes atendidos</span></div>
+            <div><strong>4.9</strong><span>avaliação média</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="servicos">
+      <div class="section container">
+        <div class="section-heading"><div><span class="section-label">02 / Serviços</span><h2>Escolha o seu<br><em>momento Elite.</em></h2></div><p>Do clássico ao contemporâneo, oferecemos cuidado preciso para o seu estilo.</p></div>
+        <div class="service-grid">
+          <article class="service-card featured"><span class="service-number">01</span><div><h3>Corte Elite</h3><p>Consultoria de estilo, lavagem e finalização premium.</p></div><div class="service-bottom"><strong>R$ 45</strong><button class="book-service" data-service="Corte Elite">Agendar <span>↗</span></button></div></article>
+          <article class="service-card"><span class="service-number">02</span><div><h3>Barba Clássica</h3><p>Toalha quente, navalha e produtos selecionados.</p></div><div class="service-bottom"><strong>R$ 35</strong><button class="book-service" data-service="Barba Clássica">Agendar <span>↗</span></button></div></article>
+          <article class="service-card"><span class="service-number">03</span><div><h3>Experiência Completa</h3><p>Corte e barba para renovar o visual por inteiro.</p></div><div class="service-bottom"><strong>R$ 70</strong><button class="book-service" data-service="Experiência Completa">Agendar <span>↗</span></button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="appointment section container" id="agendar">
+      <div><span class="section-label">03 / Atendimento</span><h2>Seu próximo<br><em>visual começa aqui.</em></h2></div>
+      <div class="appointment-card" id="contato">
+        <p>Escolha o serviço e mande uma mensagem. Nós cuidamos do resto.</p>
+        <button class="button button-dark" id="open-booking">Agendar pelo WhatsApp <span>↗</span></button>
+        <small>Terça a sábado · 9h às 20h</small>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-content"><a class="brand" href="#inicio"><span class="brand-mark">B</span><span>Barbearia <strong>Elite</strong></span></a><p>© 2026 Barbearia Elite. Feito para quem valoriza os detalhes.</p><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+
+  <div class="modal" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Fechar">×</button>
+      <span class="section-label">Reserva rápida</span>
+      <h2 id="booking-title">Vamos marcar<br><em>seu momento.</em></h2>
+      <form id="booking-form">
+        <label>Seu nome<input type="text" id="client-name" placeholder="Como podemos te chamar?" required></label>
+        <label>Serviço<select id="service-select" required><option value="Corte Elite">Corte Elite · R$ 45</option><option value="Barba Clássica">Barba Clássica · R$ 35</option><option value="Experiência Completa">Experiência Completa · R$ 70</option></select></label>
+        <button class="button button-gold" type="submit">Continuar no WhatsApp <span>↗</span></button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
